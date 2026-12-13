@@ -346,7 +346,7 @@ else
  cat <<EOF > "$META_FILE"
 {
   "schemaVersion": 1,
-  "name": "Freedreno Turnip Driver ${mesa_ver}-gcc",
+        "name": "Mesa-Turnip Révision 5 Seconde Édition",
   "description": "Compiled using Android GCC (AmanoTeam)",
   "author": "v3kt0r-87",
   "packageVersion": "3",
